@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Objects</title>
+</head>
+<body>
+<script>
+const product = {
+  name: 'socks',
+  price: 1090,
+};
+console.log(product);
+console.log(product.name);
+console.log(product.price);
+
+product.name = 'cotton socks';
+console.log(product);
+
+product.newProperty = true;
+console.log(product);
+delete product.newProperty;
+console.log(product);
+
+
+const item1 = {
+  name: 't-shirt',
+  price: 2500,
+  inStock: true,
+  rating: {
+    stars: 4.5,
+  count: 88
+}
+};
+console.log(item1);
+console.log(item1.name);
+console.log(item1.price);
+console.log(item1.inStock);
+console.log(item1.rating);
+console.log(item1.rating.stars);
+console.log(item1.rating.count);
+console.log(JSON.stringify(item1));
+console.log(JSON.parse(JSON.stringify(item1)));
+
+
+
+</script>
+
+   </body>
+</html>
+
+
+
+
+
+
+

@@ -1,0 +1,8 @@
+{
+  "name": "lawrenceautos-mono",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "stripe": "^11.0.0"
+  }
+}
